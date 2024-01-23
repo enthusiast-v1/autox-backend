@@ -4,9 +4,9 @@
   "description": "Comprehensive Mobility Solutions Platform",
   "main": "src/server.ts",
   "scripts": {
-    "dev": "ts-node-dev --respawn --transpile-only src/server.ts",
-    "start": "node dist/server.js",
-    "build": "tsc",
+    "dev": "node init && ts-node-dev --respawn --transpile-only src/server.ts",
+    "start": "node init && node dist/server.js",
+    "build": "node init && tsc",
     "prepare": "husky install",
     "test": "echo \"Error: no test specified\" && exit 1",
     "lint:check": "eslint --ignore-path .eslintignore --ext .js,.ts .",
@@ -36,6 +36,7 @@
     "express": "^4.18.2",
     "http-status": "^1.7.3",
     "jsonwebtoken": "^9.0.2",
+    "node-fetch": "^3.3.2",
     "prisma": "^5.8.1",
     "zod": "^3.22.4"
   },
